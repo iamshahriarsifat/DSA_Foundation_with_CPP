@@ -1,0 +1,1 @@
+{"name":"Local: marge_sorted","url":"d:\\Decode C++\\Arrays\\Special Algorithms\\Marge_2sorted.cpp\\marge_sorted.cpp","tests":[{"id":1789491985399,"input":"5\n2 3 6 7 10\n4\n1 4 5 8","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Decode C++\\Arrays\\Special Algorithms\\Marge_2sorted.cpp\\marge_sorted.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+else if(p==0) cout<<"No Profit No Loss";
